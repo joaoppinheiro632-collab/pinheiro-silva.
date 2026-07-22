@@ -1,0 +1,73 @@
+.form-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.orcamento-form h3 {
+  color: var(--primary-green);
+  border-bottom: 2px solid var(--light-gray);
+  padding-bottom: 8px;
+  margin: 25px 0 15px 0;
+  font-size: 1.1rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.sucesso-card {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.sucesso-card h2 {
+  color: var(--primary-green);
+  margin-bottom: 20px;
+}
+
+.protocolo-box {
+  background: var(--light-gray);
+  padding: 20px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.protocolo-box span {
+  display: block;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.protocolo-box strong {
+  font-size: 1.8rem;
+  color: var(--dark-gray);
+  letter-spacing: 2px;
+}
+
+.status-badge {
+  display: inline-block;
+  background: #fff3cd;
+  color: #856404;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.mensagem-sucesso {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.aviso-analise {
+  color: #777;
+  font-size: 0.9rem;
+}

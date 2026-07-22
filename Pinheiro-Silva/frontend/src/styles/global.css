@@ -1,0 +1,68 @@
+:root {
+  --primary-green: #1f8f4a;
+  --dark-gray: #2e2e2e;
+  --light-gray: #f2f2f2;
+  --white: #ffffff;
+  --black: #000000;
+  --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+}
+
+body {
+  background-color: var(--light-gray);
+  color: var(--dark-gray);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Componentes Globais */
+.btn-primary {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+.btn-primary:hover {
+  background-color: #176d38;
+  box-shadow: 0 4px 12px rgba(31, 143, 74, 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--dark-gray);
+  color: var(--white);
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  background-color: var(--black);
+}
